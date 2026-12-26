@@ -164,14 +164,16 @@ My professional work includes **Sports Pro**, a production sportsbook platform i
 
 I have led and mentored engineers through coaching, 1:1s, engineering discussions, hiring, planning, and delivery coordination. I enjoy helping teams make architectural decisions explicit and build software they can understand, extend, and operate.
 
-Explore my professional work in my [portfolio](https://dannysequeira.dev/en/projects).
+[Sports Pro case study](https://dannysequeira.dev/en/projects/sports-pro-betanythingproject) · [All professional work](https://dannysequeira.dev/en/projects)
 
 ## Technical writing
 
 I write about software architecture, system design, engineering trade-offs, and the lessons that emerge from building real projects.
 
-- [Designing for Evolution: Build for Today Without Overengineering Tomorrow](https://dannysequeira.dev/en/blog/designing-for-evolution-build-for-today-without-overengineering-tomorrow)
-- [Odds Management and Live Updates](https://dannysequeira.dev/en/blog/odds-management-and-live-updates)
+- [Designing for Evolution: How to Build for Today Without Overengineering Tomorrow](https://dannysequeira.dev/en/blog/designing-for-evolution-build-for-today-without-overengineering-tomorrow)
+- [Odds Management and Live Updates: Building a Scalable System Without Losing Your Mind](https://dannysequeira.dev/en/blog/odds-management-and-live-updates)
+- [Realtime Data Backend: designing systems that survive failure](https://dannysequeira.dev/en/blog/resilient-realtime-data-backend)
+- [Realtime Data Frontend: rendering the impossible without sacrificing experience](https://dannysequeira.dev/en/blog/realtime-data-frontend-performance)
 
 [All articles](https://dannysequeira.dev/en/blog)
 
